@@ -7,7 +7,7 @@
     "lint": "turbo lint",
     "type-check": "turbo type-check",
     "clean": "turbo clean && rm -rf node_modules",
-    "test:dependency-guards": "node --test apps/web/scripts/tests/dependency-depth-guard.test.mjs scripts/test-document-parser-dependencies.mjs scripts/test-zod-security.mjs scripts/tests/matcher-security.test.mjs"
+    "test:dependency-guards": "node --test apps/web/scripts/tests/dependency-depth-guard.test.mjs scripts/test-document-parser-dependencies.mjs scripts/test-zod-security.mjs scripts/tests/matcher-security.test.mjs scripts/tests/minimatch-security-regression.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
@@ -55,7 +55,7 @@
       "mammoth>argparse": "2.0.1",
       "mammoth>@xmldom/xmldom": "0.8.15",
       "sharp@<0.35.5": "0.35.5",
-      "minimatch": "11.0.1",
+      "minimatch": "11.0.10",
       "zod@<4.6.6": "4.6.7"
     }
   }
