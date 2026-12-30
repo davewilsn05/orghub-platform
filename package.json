@@ -55,7 +55,7 @@
       "mammoth>argparse": "2.0.1",
       "mammoth>@xmldom/xmldom": "0.8.15",
       "sharp@<0.35.5": "0.35.5",
-      "minimatch": "11.0.10",
+      "minimatch": "11.0.31",
       "zod@<4.6.6": "4.6.7",
       "semver@>=5 <5.7.3": "5.7.3",
       "semver@>=6 <6.3.2": "6.3.2",

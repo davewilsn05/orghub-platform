@@ -7,7 +7,7 @@ import process from "node:process";
 import { log } from "node:console";
 const preferred = path.join(
   process.cwd(),
-  "node_modules/.pnpm/minimatch@11.0.10",
+  "node_modules/.pnpm/minimatch@11.0.31",
 );
 const base = path.resolve(
     process.argv[2] ||
